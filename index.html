@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Moharani ❤️</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(135deg,#ff4b8b,#ffb6c1,#ffd6e8);
+overflow:hidden;
+}
+
+.card{
+background:white;
+padding:40px;
+border-radius:20px;
+text-align:center;
+box-shadow:0 10px 30px rgba(0,0,0,.2);
+max-width:500px;
+animation:zoom 1s ease;
+}
+
+h1{
+font-size:45px;
+color:#ff0066;
+margin-bottom:15px;
+}
+
+h2{
+color:#ff4d88;
+margin-bottom:15px;
+}
+
+p{
+font-size:20px;
+color:#444;
+line-height:1.8;
+}
+
+button{
+margin-top:25px;
+padding:12px 28px;
+border:none;
+background:#ff0066;
+color:white;
+font-size:18px;
+border-radius:50px;
+cursor:pointer;
+transition:.3s;
+}
+
+button:hover{
+background:#e6005c;
+transform:scale(1.08);
+}
+
+@keyframes zoom{
+from{transform:scale(.5);opacity:0;}
+to{transform:scale(1);opacity:1;}
+}
+
+.heart{
+position:absolute;
+font-size:24px;
+color:red;
+animation:fall linear infinite;
+}
+
+@keyframes fall{
+0%{
+transform:translateY(-100px);
+opacity:1;
+}
+100%{
+transform:translateY(110vh);
+opacity:0;
+}
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+<h1>🎂 Happy Birthday 🎂</h1>
+
+<h2>💖 Moharani 💖</h2>
+
+<p>
+আজকের এই বিশেষ দিনে তোমার জীবনে আসুক
+অনেক সুখ, ভালোবাসা আর সফলতা।
+তোমার প্রতিটি হাসি যেন পৃথিবীকে আরও সুন্দর করে তোলে।
+<br><br>
+❤️ জন্মদিনের অনেক অনেক শুভেচ্ছা ❤️
+</p>
+
+<button onclick="showWish()">Click Here 🎁</button>
+</div>
+
+<script>
+
+function showWish(){
+alert("🎉 Happy Birthday Moharani ❤️\nসবসময় হাসিখুশি থেকো।");
+}
+
+function createHeart(){
+
+const heart=document.createElement("div");
+
+heart.className="heart";
+
+heart.innerHTML="❤";
+
+heart.style.left=Math.random()*100+"vw";
+
+heart.style.animationDuration=(Math.random()*3+3)+"s";
+
+heart.style.fontSize=(Math.random()*25+15)+"px";
+
+document.body.appendChild(heart);
+
+setTimeout(()=>{
+heart.remove();
+},6000);
+
+}
+
+setInterval(createHeart,250);
+
+</script>
+
+</body>
+</html>
